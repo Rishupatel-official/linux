@@ -1,0 +1,40 @@
+# Operating Systems Shell Lab Experiments
+
+Thirty standalone Bash scripts for the Linux shell lab.
+
+## Running a script
+
+Run a script with `bash filename.sh`, or make it executable with `chmod +x filename.sh` and run it directly.
+
+## Experiments
+
+- exp01_print_student_details.sh
+- exp02_sum_average_and_product_of_four_integers.sh
+- exp03_exchange_the_values_of_two_variables.sh
+- exp04_print_lines_in_a_file_that_contain_a_number.sh
+- exp05_display_digits_in_odd_positions_of_a_five_digit_number.sh
+- exp06_reverse_the_digits_of_a_five_digit_integer.sh
+- exp07_find_the_largest_of_three_numbers.sh
+- exp08_search_a_sorted_list_using_binary_search.sh
+- exp09_concatenate_two_strings_and_find_the_result_length.sh
+- exp10_find_the_position_of_a_substring.sh
+- exp11_display_alternate_digits_of_a_seven_digit_number_starting_at_the_first.sh
+- exp12_find_the_gcd_of_two_non_negative_integers.sh
+- exp13_check_whether_a_string_is_a_palindrome.sh
+- exp14_find_the_sum_of_1_1_2_1_n.sh
+- exp15_find_the_smallest_of_four_numbers.sh
+- exp16_add_subtract_and_multiply_two_command_line_integers.sh
+- exp17_convert_a_file_s_contents_to_uppercase.sh
+- exp18_count_characters_lines_and_words_in_a_file.sh
+- exp19_concatenate_the_contents_of_two_files.sh
+- exp20_find_the_factorial_of_a_number.sh
+- exp21_check_whether_a_user_is_logged_in.sh
+- exp22_check_a_file_s_executable_permission_and_add_it_if_needed.sh
+- exp23_display_a_menu_and_run_the_selected_command.sh
+- exp24_find_the_average_of_command_line_numbers.sh
+- exp25_sort_command_line_numbers_in_descending_order_using_bubble_sort.sh
+- exp26_find_the_sum_of_the_digits_of_a_five_digit_number.sh
+- exp27_count_occurrences_of_a_digit_in_a_number.sh
+- exp28_print_the_four_row_star_pattern.sh
+- exp29_print_the_four_row_consecutive_number_pattern.sh
+- exp30_create_sort_and_search_an_employee_data_file.sh
